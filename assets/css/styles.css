@@ -376,12 +376,17 @@ section {
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
-  text-shadow: 0 2px 8px #d4af37cc, 0 0 2px #fffbe6, 0 1px 0 #bfa13a;
+  text-shadow:
+    0 2px 8px #d4af37cc,
+    0 0 2px #fffbe6,
+    0 1px 0 #bfa13a;
   padding: 0.15em 0.5em;
   border-radius: 8px;
   background-size: 200% 200%;
   animation: goldShine 2.5s linear infinite;
-  transition: box-shadow 0.3s, background 0.3s;
+  transition:
+    box-shadow 0.3s,
+    background 0.3s;
 }
 
 @keyframes goldShine {
@@ -439,7 +444,10 @@ section {
   flex-direction: column;
   align-items: flex-start;
   border: 1.2px solid rgba(212, 175, 55, 0.1);
-  transition: box-shadow 0.3s, border-color 0.3s, transform 0.2s;
+  transition:
+    box-shadow 0.3s,
+    border-color 0.3s,
+    transform 0.2s;
   position: relative;
 }
 
@@ -526,12 +534,13 @@ section {
 
 .project-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-  gap: 2rem;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.8rem;
+  max-width: 100%;
 }
 
 .project-card {
-  background: var(--dark-gradient);
+  background: #1e1e1e;
   border-radius: 8px;
   overflow: visible;
   box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
@@ -564,11 +573,12 @@ section {
 }
 
 .project-info {
-  padding: 1.5rem;
+  padding: 0.8rem 1rem;
 }
 
 .project-info h3 {
-  margin-bottom: 1rem;
+  margin-bottom: 0.3rem;
+  font-size: 1rem;
   color: var(--secondary-color);
   background: var(--gold-gradient);
   -webkit-background-clip: text;
@@ -578,26 +588,33 @@ section {
 
 .project-info p {
   color: var(--text-color);
+  font-size: 0.85rem;
+  line-height: 1.4;
+  margin-bottom: 0.3rem;
 }
 
 .project-tags {
   display: flex;
-  gap: 0.5rem;
-  margin: 1rem 0;
+  gap: 0.4rem;
+  margin: 0.4rem 0;
   flex-wrap: wrap;
 }
 
 .project-tags span {
   background: rgba(212, 175, 55, 0.1);
   color: var(--secondary-color);
-  padding: 0.32em 1.1em 0.32em 1.1em;
+  padding: 0.2em 0.6em;
   border-radius: 999px;
-  font-size: 0.92rem;
+  font-size: 0.75rem;
   border: none;
   font-weight: 500;
   letter-spacing: 0.04em;
   box-shadow: 0 1px 4px rgba(212, 175, 55, 0.08);
-  transition: background 0.22s, color 0.22s, box-shadow 0.22s, transform 0.18s;
+  transition:
+    background 0.22s,
+    color 0.22s,
+    box-shadow 0.22s,
+    transform 0.18s;
   cursor: pointer;
   user-select: none;
 }
@@ -617,8 +634,11 @@ section {
   color: var(--secondary-color);
   text-decoration: underline;
   font-weight: 600;
-  margin-top: 1rem;
-  transition: color 0.25s, text-shadow 0.25s;
+  margin-top: 0.2rem;
+  font-size: 0.85rem;
+  transition:
+    color 0.25s,
+    text-shadow 0.25s;
   border-radius: 3px;
   padding: 0 0.2em;
   position: relative;
@@ -629,7 +649,9 @@ section {
 .project-link:hover {
   color: #fffbe6;
   background: none;
-  text-shadow: 0 2px 8px #d4af37cc, 0 0 2px #fffbe6;
+  text-shadow:
+    0 2px 8px #d4af37cc,
+    0 0 2px #fffbe6;
   text-decoration: underline;
   z-index: 3;
 }
@@ -656,13 +678,17 @@ section {
   gap: 2.5rem;
   background: rgba(26, 26, 26, 0.92);
   border-radius: 18px;
-  box-shadow: 0 4px 32px rgba(212, 175, 55, 0.13), 0 1.5px 8px rgba(0, 0, 0, 0.08);
+  box-shadow:
+    0 4px 32px rgba(212, 175, 55, 0.13),
+    0 1.5px 8px rgba(0, 0, 0, 0.08);
   padding: 2.5em 3em;
   margin-bottom: 2.5rem;
   align-items: center;
   justify-content: center;
   border: none;
-  transition: box-shadow 0.3s, border-color 0.3s;
+  transition:
+    box-shadow 0.3s,
+    border-color 0.3s;
 }
 
 .contact-info:hover {
@@ -682,7 +708,11 @@ section {
   box-shadow: 0 2px 8px rgba(212, 175, 55, 0.08);
   border: none;
   font-weight: 500;
-  transition: background 0.22s, color 0.22s, box-shadow 0.22s, transform 0.18s;
+  transition:
+    background 0.22s,
+    color 0.22s,
+    box-shadow 0.22s,
+    transform 0.18s;
   cursor: pointer;
   min-width: 150px;
 }
@@ -961,7 +991,9 @@ section {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  transition: box-shadow 0.3s, border-color 0.3s;
+  transition:
+    box-shadow 0.3s,
+    border-color 0.3s;
 }
 
 .education-card:hover {
@@ -1031,7 +1063,10 @@ section {
   color: var(--text-color);
   font-size: 1.05rem;
   line-height: 1.7;
-  transition: box-shadow 0.3s, border-color 0.3s, transform 0.2s;
+  transition:
+    box-shadow 0.3s,
+    border-color 0.3s,
+    transform 0.2s;
 }
 
 .study-card:hover {
@@ -1282,7 +1317,9 @@ section {
   color: var(--secondary-color);
   font-size: 2.3rem;
   opacity: 0.85;
-  transition: color 0.3s, opacity 0.3s;
+  transition:
+    color 0.3s,
+    opacity 0.3s;
 }
 
 .scroll-down:hover {
@@ -1323,7 +1360,6 @@ section {
 
 .education .container,
 .work .container,
-.projects .container,
 .skill-section .container {
   width: 100%;
   max-width: 625px;
@@ -1332,6 +1368,17 @@ section {
   display: flex;
   flex-direction: column;
   justify-content: center;
+}
+
+.projects .container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-top: 150px;
 }
 
 .current-study .container {
