@@ -1,0 +1,4 @@
+# GitHub Pages (Jekyll): treat Markdown files without front matter as plain static files,
+# so msgpack-converter.md is served only as raw Markdown and is not also rendered into msgpack-converter.html.
+optional_front_matter:
+  enabled: false

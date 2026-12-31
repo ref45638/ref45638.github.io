@@ -1,0 +1,27 @@
+# ref45638.github.io
+
+> Personal site of ref45638, a backend engineer who works mainly with Go, and the address where the side projects are published. The most documented project is MsgPack Converter, a free browser tool that converts between MessagePack and JSON.
+
+Every page is static and can be read without signing in. Each side project is published from its own GitHub repository and lives in its own folder under this host.
+
+## Site
+
+- [Home page](https://ref45638.github.io/): About, education, side projects, skills, work experience and contact links
+
+## MsgPack Converter
+
+- [MsgPack Converter](https://ref45638.github.io/msgpack-converter/): Online tool that decodes MessagePack from Base64, Hex or a Go byte slice to JSON and encodes JSON back to MessagePack; the conversion runs in the browser
+- [MsgPack Converter as Markdown](https://ref45638.github.io/msgpack-converter.md): The guide, worked example and FAQ from that page as plain Markdown
+- [About MsgPack Converter](https://ref45638.github.io/msgpack-converter/about/): Who maintains the tool, its history, how it is built and how to get in touch
+- [Privacy](https://ref45638.github.io/msgpack-converter/privacy/): What the tool does with the data you convert and which third-party services the site loads
+- [MsgPack Converter llms.txt](https://ref45638.github.io/msgpack-converter/llms.txt): Key facts and page list for that project
+
+## Other side projects
+
+- [Slot Cascade Simulator](https://ref45638.github.io/slot-cascade-simulator/): A slot game cascade mechanism simulator with interactive visualization
+- [Traveler](https://ref45638.github.io/traveler/): A travel itinerary planner with a drag-and-drop interface and expense splitting
+- [Smart Community](https://ref45638.github.io/smart-community/): A smart community management system with resident and admin portals
+
+## Optional
+
+- [GitHub profile](https://github.com/ref45638): Source repositories for the projects above
